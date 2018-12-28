@@ -21,7 +21,7 @@ Example:
 call:
 ` # python sophos.py 'sph-dev' '4444' 'admin' 'zabbix' 'time' 'recurring'`
 
-api link: /objects/time/recurring/
+API link: https://sph-dev:4444/api/objects/time/recurring/
 
 `{"data":[
 {
