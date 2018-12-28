@@ -20,47 +20,48 @@ It's designed to be quite universal for all of the Sophos API methods that are f
 Example: 
 call:
 ` # python sophos.py 'sph-dev' '4444' 'admin' 'zabbix' 'time' 'recurring'`
-return:
-`{"data":[`
-`{`
-`"{#COMMENT}":"",`
-`"{#_TYPE}":"time/recurring",`
-`"{#NAME}":"Work hours",`
-`"{#START_TIME}":"08:00:00",`
-`"{#WEEKDAYS}":"[u'Mon', u'Tue', u'Wed', u'Thu', u'Fri']",`
-`"{#_LOCKED}":"",`
-`"{#END_TIME}":"17:00:00",`
-`"{#_REF}":"REF_DefaultTimeEventWork"`
-`},`
-`{`
-`"{#COMMENT}":"",`
-`"{#_TYPE}":"time/recurring",`
-`"{#NAME}":"Lunch",`
-`"{#START_TIME}":"12:00:00",`
-`"{#WEEKDAYS}":"[u'Mon', u'Tue', u'Wed', u'Thu', u'Fri', u'Sat', u'Sun']",`
-`"{#_LOCKED}":"",`
-`"{#END_TIME}":"13:00:00",`
-`"{#_REF}":"REF_DefaultTimeEventLunch"`
-`},`
-`{`
-`"{#COMMENT}":"",`
-`"{#_TYPE}":"time/recurring",`
-`"{#NAME}":"Time to install updates",`
-`"{#START_TIME}":"21:00:00",`
-`"{#WEEKDAYS}":"[u'Mon', u'Tue', u'Wed', u'Thu', u'Fri', u'Sat', u'Sun']",`
-`"{#_LOCKED}":"",`
-`"{#END_TIME}":"23:00:00",`
-`"{#_REF}":"REF_DefaultTimeEventAutoinstall"`
-`},`
-`{`
-`"{#COMMENT}":"",`
-`"{#_TYPE}":"time/recurring",`
-`"{#NAME}":"Weekend",`
-`"{#START_TIME}":"00:00:00",`
-`"{#WEEKDAYS}":"[u'Sat', u'Sun']",`
-`"{#_LOCKED}":"",`
-`"{#END_TIME}":"23:59:00",`
-`"{#_REF}":"REF_DefaultTimeEventWeekend"`
-`}`
-`]}`
+
 api link: /objects/time/recurring/
+
+`{"data":[
+{
+"{#COMMENT}":"",
+"{#_TYPE}":"time/recurring",
+"{#NAME}":"Work hours",
+"{#START_TIME}":"08:00:00",
+"{#WEEKDAYS}":"[u'Mon', u'Tue', u'Wed', u'Thu', u'Fri']",
+"{#_LOCKED}":"",
+"{#END_TIME}":"17:00:00",
+"{#_REF}":"REF_DefaultTimeEventWork"
+},
+{
+"{#COMMENT}":"",
+"{#_TYPE}":"time/recurring",
+"{#NAME}":"Lunch",
+"{#START_TIME}":"12:00:00",
+"{#WEEKDAYS}":"[u'Mon', u'Tue', u'Wed', u'Thu', u'Fri', u'Sat', u'Sun']",
+"{#_LOCKED}":"",
+"{#END_TIME}":"13:00:00",
+"{#_REF}":"REF_DefaultTimeEventLunch"
+},
+{
+"{#COMMENT}":"",
+"{#_TYPE}":"time/recurring",
+"{#NAME}":"Time to install updates",
+"{#START_TIME}":"21:00:00",
+"{#WEEKDAYS}":"[u'Mon', u'Tue', u'Wed', u'Thu', u'Fri', u'Sat', u'Sun']",
+"{#_LOCKED}":"",
+"{#END_TIME}":"23:00:00",
+"{#_REF}":"REF_DefaultTimeEventAutoinstall"
+},
+{
+"{#COMMENT}":"",
+"{#_TYPE}":"time/recurring",
+"{#NAME}":"Weekend",
+"{#START_TIME}":"00:00:00",
+"{#WEEKDAYS}":"[u'Sat', u'Sun']",
+"{#_LOCKED}":"",
+"{#END_TIME}":"23:59:00",
+"{#_REF}":"REF_DefaultTimeEventWeekend"
+}
+]}`
