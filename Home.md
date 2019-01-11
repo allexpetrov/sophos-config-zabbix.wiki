@@ -17,6 +17,7 @@ Welcome to the sophos-config-zabbix wiki!
 
 This is a python script to perform the general API call and convert it to the valid JSON format. 
 It's designed to be quite universal for all of the Sophos API methods that are following the /objects/method/call notation. 
+
 Example: 
 call:
 ` # python sophos.py 'sph-dev' '4444' 'admin' 'zabbix' 'time' 'recurring'`
